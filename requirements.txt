@@ -1,0 +1,12 @@
+
+streamlit
+pandas
+numpy
+scikit-learn
+joblib
+shap
+plotly
+requests
+python-whois
+beautifulsoup4
+nltk
